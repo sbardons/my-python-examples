@@ -1,0 +1,1 @@
+alphas = np.logspace(-6, 6, 200)
