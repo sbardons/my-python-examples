@@ -1,4 +1,6 @@
 lines = ['Readme', 'How to write text files in Python']
+
+
 with open('listfile.txt', 'w') as f:
     f.write('something \n'.join(lines))
     
@@ -14,6 +16,7 @@ pprint.pprint({'avglen': 4.419354838709677,
                'mosts:': 'your',
                'longs:': ['stretched'],
                'shorts:': ['i', 'a'],})
+               
 
 #From HLIC pipeline - to automate
 my dictionary = {'remove_index_w3':remove_Index, 'add_index_w3':addIndex,
