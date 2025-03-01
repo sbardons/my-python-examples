@@ -77,4 +77,4 @@ adr.spark_glob_all(host='hechlj',
 # Lookup class
 test = adr.Lookup('key', 'value')
 test.create_lookup_source(spark)
-test.add_to_lookup(spark, anom, 'nino', 'adr_id') 
+test.add_to_lookup(spark, anom, 'nino', 'adr_id')

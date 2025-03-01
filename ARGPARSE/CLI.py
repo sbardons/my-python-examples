@@ -1,7 +1,8 @@
+"Command Line Interface"
+
 import argparse
 from collections import Counter
 
-print('silvia')
 
 def count_letters(s):
     return {k:v for k,v in Counter(s).items()}

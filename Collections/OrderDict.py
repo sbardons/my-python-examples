@@ -16,11 +16,11 @@ od['a'] = 1
 od['b'] = 2
 od['c'] = 3
 od['d'] = 4
-	
+
 print('Before Deleting')
 for key, value in od.items():
 	print(key, value)
-	
+
 # deleting element
 od.pop('a')
 
@@ -32,7 +32,7 @@ for key, value in od.items():
 	print(key, value)
 ##############
 
-# If the value of a certain key is changed, the position of the key remains unchanged in OrderedDictt
+# If the value of a certain key is changed, the position of the key remains unchanged in OrderedDict
 
 print("Before:\n")
 od = OrderedDict()
