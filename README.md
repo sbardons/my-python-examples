@@ -1,2 +1,2 @@
 # examples_python
-Examples of useful python scrips
+Examples of useful python scripts
