@@ -1,0 +1,10 @@
+# Pre commit hooks
+
+repos:
+-   repo: local
+    hooks:
+    -   id: black
+        name: black
+        entry: black
+        language: system
+        types: [python]
