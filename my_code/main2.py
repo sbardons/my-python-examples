@@ -11,9 +11,9 @@ if __name__ == "__main__":
 from libs.my_package import module
 
 data = {
-  "firstname": ["Sally", "Mary", "John"],
-  "age": [50, 40, 30],
-  "favourite color": ['blue', 'red', 'green']
+    "firstname": ["Sally", "Mary", "John"],
+    "age": [50, 40, 30],
+    "favourite color": ["blue", "red", "green"],
 }
 
 df = pd.DataFrame(data)

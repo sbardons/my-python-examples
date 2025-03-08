@@ -6,18 +6,19 @@ class MyClass:
         return self.name
 
 
-
-#Example
+# Example
 class User:
     """Description"""
+
     def __init__(self, full_name, birthday):
         self.name = full_name
         self.birthday = birthday
 
-        #Extract first and last name
+        # Extract first and last name
         name_pieces = full_name.split(" ")
         self.first_name = name_pieces[0]
         self.last_name = name_pieces[1]
+
 
 user = User("Dave Bowman", "19761209")
 print(user.name)

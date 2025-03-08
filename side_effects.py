@@ -1,5 +1,6 @@
 import socket
 
+
 def careful_reader(sock):
     sock.settimeout(5)
     try:
@@ -16,6 +17,7 @@ def careful_reader(sock):
     except socket.timeout:
         return -3
     return len(line.strip())
+
 
 from io import TextIOBase
 from unittest import mock

@@ -1,4 +1,3 @@
-    
 import pyspark
 
 from typing import List
@@ -12,6 +11,7 @@ from pyspark.sql.types import (
 )
 
 from functools import reduce
+
 
 def deduplicate_schema(duplicated_list: list) -> list:
     """Get expected schema by deduplicating list of combined input schemas.
@@ -55,12 +55,12 @@ schema3 = StructType(
 
 
 schema4 = StructType(
-        [
-            StructField("col1", StringType(), True),
-            StructField("col2", StringType(), True),
-            StructField("col3", StringType(), True),
-        ],
-    )
+    [
+        StructField("col1", StringType(), True),
+        StructField("col2", StringType(), True),
+        StructField("col3", StringType(), True),
+    ],
+)
 
 
 test = deduplicate_schema(schema1.fields + schema4.fields)
@@ -69,7 +69,7 @@ duplicated_list = schema1.fields + schema4.fields
 
 
 for k in duplicated_list:
-    print (k)
+    print(k)
 
 
 def union_by_name(
@@ -96,6 +96,7 @@ def union_by_name(
         raise ValueError(msg)
 
     return reduce(lambda df1, df2: df1.unionByName(df2, allow_missing_cols), dfs)
+
 
 input_df1 = [
     (schema1),

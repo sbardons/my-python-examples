@@ -3,10 +3,11 @@ Doing so allows to add properties and even methods to the decorate function."""
 
 import random
 
-class Elephant:   #class decorator
+
+class Elephant:  # class decorator
     def __init__(self, fnc):
         self._fnc = fnc
-        self._memory =[]
+        self._memory = []
 
     def __call__(self):
 
@@ -18,9 +19,11 @@ class Elephant:   #class decorator
 
         return self._memory
 
+
 @Elephant
 def random_odd_digit():
-    return random.choice([1,5,6,7,9])
+    return random.choice([1, 5, 6, 7, 9])
+
 
 print(random_odd_digit())
 print(random_odd_digit.memory())

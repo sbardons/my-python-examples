@@ -17,8 +17,6 @@ os._exit() in Python
 https://www.geeksforgeeks.org/python-exit-commands-quit-exit-sys-exit-and-os-_exit/
 """
 
-
-
 for i in range(10):
     if i == 5:
         print(quit)
@@ -37,8 +35,9 @@ for i in range(10):
 #  be used in production code while os._exit() is for special cases only when the immediate exit is required
 
 import sys
+
 age = 17
-if age < 18:    
-    sys.exit("Age less than 18")    
+if age < 18:
+    sys.exit("Age less than 18")
 else:
     print("Age is not less than 18")
