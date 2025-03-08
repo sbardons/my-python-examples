@@ -8,8 +8,6 @@
 # df1 = df.where(df !=0, 1)
 
 
-
-
 # def my_sum(*args):
 #     result = 0
 # # Iterating over the Python args tuple
@@ -51,7 +49,8 @@ print("date_object =", date_object)
 print("type of date_object =", type(date_object))
 
 import sys
+
 try:
-  sys.exit("This is an exit!")
+    sys.exit("This is an exit!")
 except SystemExit as message:
-  print(message)
+    print(message)

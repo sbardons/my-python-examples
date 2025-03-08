@@ -3,6 +3,7 @@
 
 import statistics
 
+
 class NumberList:
     def __init__(self, *numbers):
         self._data = numbers
@@ -11,18 +12,17 @@ class NumberList:
     def mean(self):
         return statistics.mean(self._data)
 
-    @property   #better than above
+    @property  # better than above
     def lenght(self):
         return len(self._data)
 
 
-#Create an object of type NumberList
-fibo = NumberList(1,1,2,3,5)
+# Create an object of type NumberList
+fibo = NumberList(1, 1, 2, 3, 5)
 
-#Call the NumberList.mean() method
-print('mean: {}'.format(fibo.mean()))
-print('length1: {}'.format(fibo.lenghta))
+# Call the NumberList.mean() method
+print("mean: {}".format(fibo.mean()))
+print("length1: {}".format(fibo.lenghta))
 
-#Get the NumberList.lenght property
-print('length2: {}'.format(fibo.lenght))
-
+# Get the NumberList.lenght property
+print("length2: {}".format(fibo.lenght))

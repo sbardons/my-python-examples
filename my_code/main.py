@@ -1,5 +1,6 @@
-#dirty trick
+# dirty trick
 import sys
+
 sys.path.append("../libs")
 
 from my_package.classes import MyClass
